@@ -1,70 +1,62 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:06B6D4&height=220&section=header&text=4.21KR1&fontSize=65&fontColor=38BDF8&animation=fadeIn&fontAlignY=38&desc=CYBER%20TECH%20DEVELOPER&descAlignY=58&descSize=18)
-
 <div align="center">
 
-# `> SYSTEM ONLINE_`
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050B18,35:0B1F3A,70:075985,100:06B6D4&text=4.21KR1&fontSize=76&fontColor=EAF7FF&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=15&descAlignY=61&animation=twinkling" />
 
-**Building technology. Exploring possibilities. Creating digital solutions.**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2200&pause=650&color=38BDF8&center=true&vCenter=true&width=680&lines=ANDROID+%2F+WEB+DEVELOPMENT;BUILDING+TOOLS+THAT+SOLVE+REAL+PROBLEMS;LEARN.+BUILD.+IMPROVE.;POWERED+BY+CURIOSITY" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-4.21KR1-0EA5E9?style=for-the-badge&logo=github)](https://github.com/alzikri240923-ops)
-[![Profile Views](https://komarev.com/ghpvc/?username=alzikri240923-ops&style=for-the-badge&color=0891B2)](https://github.com/alzikri240923-ops)
+<br/>
+
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20ENGINEERING-0B5C83?style=flat-square&labelColor=0B1220" />
+<img src="https://img.shields.io/badge/WORKSPACE-ANDROID%20%7C%20TERMUX-0B5C83?style=flat-square&labelColor=0B1220" />
+<img src="https://komarev.com/ghpvc/?username=alzikri240923-ops&style=flat-square&color=0B5C83&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## `01 / ABOUT ME`
+## `01` / ABOUT
 
-```yaml
-name: 4.21KR1
-role: Developer & Technology Enthusiast
-environment: Android / Termux
-focus:
-  - Android Development
-  - Web Development
-  - Automation
-  - Artificial Intelligence
-  - Open Source Projects
-status: Always Learning & Building
+```text
+IDENTITY    : 4.21KR1
+FOCUS       : Software development
+ENVIRONMENT : Android • Termux • GitHub
+MINDSET     : Learn. Build. Improve.
 ```
 
-## `02 / TECH ARSENAL`
+I enjoy turning ideas into useful digital projects, exploring how software works, and building tools through a mobile-first development workflow.
+
+## `02` / TECH STACK
 
 <div align="center">
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<img src="https://skillicons.dev/icons?i=android,kotlin,java,python,js,nodejs,html,css,linux,git,github&theme=dark" />
 
 </div>
 
-## `03 / FEATURED PROJECTS`
+## `03` / SELECTED PROJECTS
 
-### 📷 KAMERA-SWIPE
-Android camera streaming project designed to connect a smartphone camera with a computer over Wi-Fi.
+| Project | Description | Status |
+|:--|:--|:--|
+| [KAMERA-SWIPE](https://github.com/alzikri240923-ops/KAMERA-SWIPE) | Android camera streaming project for a local-network webcam workflow. | Development |
+| [SUKA-NONTON](https://github.com/alzikri240923-ops/SUKA-NONTON) | Watch-together web app with synchronized playback and real-time interaction. | Development |
+| GARUDA PREPARATION 2026 | Concept for a structured preparation and learning platform. | Concept |
 
-[Repository](https://github.com/alzikri240923-ops/KAMERA-SWIPE)
-
-### 🎬 SUKA-NONTON
-A synchronized video watching platform with real-time interaction.
-
-[Repository](https://github.com/alzikri240923-ops/SUKA-NONTON)
-
-### 🦅 GARUDA PREPARATION 2026
-A preparation platform concept for learning, practice, and recruitment readiness.
-
-## `04 / GITHUB ANALYTICS`
+## `04` / GITHUB ANALYTICS
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alzikri240923-ops&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alzikri240923-ops&show_icons=true&hide_border=true&bg_color=050B18&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alzikri240923-ops&layout=compact&hide_border=true&bg_color=050B18&title_color=38BDF8&text_color=CBD5E1" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alzikri240923-ops&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1)
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=alzikri240923-ops&bg_color=050B18&color=CBD5E1&line=06B6D4&point=38BDF8&area=true&hide_border=true" />
+
+</div>
+
+## `05` / CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/alzikri240923-ops/alzikri240923-ops/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
 
 </div>
 
@@ -72,8 +64,8 @@ A preparation platform concept for learning, practice, and recruitment readiness
 
 <div align="center">
 
-`ACCESS GRANTED // THANK YOU FOR VISITING`
+**BUILD WITH PURPOSE. KEEP MOVING FORWARD.**
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:020617&height=110&section=footer)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:050B18&height=100&section=footer" />
 
 </div>
